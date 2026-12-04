@@ -1,1 +1,1 @@
-0.3|https://github.com/elSaiOwO/PS/releases/download/v0.3/GravityDash-0.3.zip
+0.3.1|https://github.com/elSaiOwO/PS/releases/download/v0.3.1/GravityDash-0.3.1.zip
