@@ -1,3 +1,3 @@
 0.5.3|https://github.com/elSaiOwO/PS/releases/download/v0.5.3/GravityDash-0.5.3.zip
 
-android|0.5.2|https://github.com/elSaiOwO/PS/releases/download/v0.5.2/GravityDash-0.5.2.apk|579575bea73a0153e193b414864a810d6569a363ffac9c711a20201ff97f716f
+android|0.5.3|https://github.com/elSaiOwO/PS/releases/download/v0.5.3/GravityDash-0.5.3.apk|45d11b78bd3ced67920b951db660b83ecab34ac469c2eb9297239cec4a84005a
